@@ -1,0 +1,76 @@
+body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;;
+      font-family: 'Courier New', monospace;
+    }
+    .stopwatch {
+        z-index: 1;
+      text-align: center;
+      background: #11111100;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgb(255, 255, 255), inset 0 0 15px rgba(255, 255, 255, 0.2);
+    }
+    .time {
+      font-size: 70px;
+      color: rgb(255, 255, 255);
+      text-shadow: 0 0 15px white, 0 0 25px white;
+      margin-bottom: 30px;
+      letter-spacing: 5px;
+      animation: glow 1s infinite;
+    }
+    @keyframes glow {
+      0%, 100% {
+        text-shadow: 0 0 15px white, 0 0 25px  white, 0 0 40px  white;
+        transform: scale(1);
+      }
+      50% {
+        text-shadow: 0 0 25px white, 0 0 45px white, 0 0 60px white;
+        transform: scale(1.05);
+      }
+    }
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      font-weight: bold;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+      color: #fff;
+    }
+    .start {
+      background: rgb(163, 163, 255);
+      box-shadow: 0 0 15px rgb(163, 163, 255);
+    }
+    .stop {
+      background: #ff99bb;
+      box-shadow: 0 0 15px #ff99bb;
+    }
+    .reset {
+      background:lightblue;
+      box-shadow: 0 0 15px lightblue;
+    }
+    button:hover {
+      transform: scale(1.1);
+    }
+    .video1{
+      position: fixed;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      z-index: -1;
+      object-fit: cover;
+    }
